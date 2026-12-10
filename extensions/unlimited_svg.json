@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "unlimited_svg",
+  "description": "Baidu Unlimited-SVG on Strix Halo: one image in, editable SVG out, original BF16 weights",
+  "homepage": "https://github.com/mecattaf/unlimited-svg-gufo-extension",
+  "license": "MIT AND BSD-3-Clause",
+  "maintainers": [
+    "@mecattaf"
+  ],
+  "source": "https://github.com/mecattaf/unlimited-svg-gufo-extension",
+  "releases": [
+    {
+      "version": "0.2.0",
+      "revision": "8770ca921f5744f0486aec249f1b583ea9cb4efd",
+      "digest": "sha256:717c6885aef3bab18e9d20d1bd029cbd8feaab6b1ffa7783f241faa03c251210",
+      "api_version": ">= 0.3.76",
+      "platforms": [
+        "linux"
+      ],
+      "notes": "FP32 activations over the original BF16 weights by default (PyTorch's model.float()): on the makers' showcase +1.8 dB PSNR over the model card's BF16 run and token-identical to PyTorch FP32 on 8 short inputs; --svg-precision bf16 keeps 0.1.0's arithmetic. One image per request through gufo serve llm; temperature 0.5 by default; a stop-only loop guard is on. Known limit: a load from a cold page cache under heavy IO can hang (fix planned for 0.2.1). Qualified against Gufo 0.41.0 (API 0.3.76). No NPU is required."
+    }
+  ]
+}

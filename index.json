@@ -718,6 +718,33 @@
       ],
       "source": "https://github.com/gufo-extensions/nemotron_asr"
     },
+    "nemotron_e4b": {
+      "base_model": "Nemotron 3.5 Bolt E4B",
+      "description": "NVIDIA Nemotron 3.5 Bolt E4B on Strix Halo: text generation with per-layer embeddings and shared KV",
+      "drafting": [],
+      "homepage": "https://github.com/AE86takumi-ai/nemotron-e4b-gufo-extension",
+      "image_input": false,
+      "license": "MIT",
+      "maintainers": [
+        "@AE86takumi-ai"
+      ],
+      "quantization": [
+        "UD-Q4_K_XL"
+      ],
+      "releases": [
+        {
+          "api_version": ">= 0.3.20",
+          "digest": "sha256:3ee4f1d9eb2bc1aee28c5395d83d58e052866acc366b78dc80c15b4c55cd95d5",
+          "notes": "Standalone E4B-only fork of franzmoca/gemma4-gufo-extension. Built on Gufo v0.41.0; text-only.",
+          "platforms": [
+            "linux"
+          ],
+          "revision": "18034b098056997994c77d0a22d596aa3676d26c",
+          "version": "0.3.0"
+        }
+      ],
+      "source": "https://github.com/AE86takumi-ai/nemotron-e4b-gufo-extension"
+    },
     "omnivoice": {
       "base_model": "OmniVoice",
       "description": "k2-fsa OmniVoice on Strix Halo: multilingual zero-shot speech synthesis with voice design and voice cloning",

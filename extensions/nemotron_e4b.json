@@ -19,6 +19,16 @@
   "image_input": true,
   "releases": [
     {
+      "version": "0.4.1",
+      "revision": "d9566f76ab55bad16bc63b4249ebc6376210f11e",
+      "digest": "sha256:bca172238f80dd48a9a71cdb904c606594b23d88b04dbceb70b935f1c3572cd7",
+      "notes": "DFlash concurrent greedy requests use the serial plan instead of falling back to autoregressive decode; first-token advance primes the draft context. C1 copy decode +244% at 99.1% acceptance; C4 copy +7.3% at 2K and -5.5% at 12K; prose slower. Benchmarks and provenance in BENCHMARKS.md.",
+      "api_version": ">= 0.3.20",
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
       "version": "0.4.0",
       "revision": "a7ccf9ec60cea274a81122e1a966f40b161f7f45",
       "digest": "sha256:624459a9d88e3a76222fabace81e29a49584c1a7afa164143157c8b9f4ed5520",

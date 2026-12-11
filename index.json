@@ -720,10 +720,13 @@
     },
     "nemotron_e4b": {
       "base_model": "Nemotron 3.5 Bolt E4B",
-      "description": "NVIDIA Nemotron 3.5 Bolt E4B on Strix Halo: text generation with per-layer embeddings and shared KV",
-      "drafting": [],
+      "description": "NVIDIA Nemotron 3.5 Bolt E4B on Strix Halo: text and images with per-layer embeddings, shared KV, greedy prompt lookup and DFlash speculative decoding",
+      "drafting": [
+        "dflash2",
+        "prompt-lookup"
+      ],
       "homepage": "https://github.com/AE86takumi-ai/nemotron-e4b-gufo-extension",
-      "image_input": false,
+      "image_input": true,
       "license": "MIT",
       "maintainers": [
         "@AE86takumi-ai"
@@ -732,6 +735,16 @@
         "UD-Q4_K_XL"
       ],
       "releases": [
+        {
+          "api_version": ">= 0.3.20",
+          "digest": "sha256:624459a9d88e3a76222fabace81e29a49584c1a7afa164143157c8b9f4ed5520",
+          "notes": "E4B vision (768-hidden tower, mmproj-BF16/F16/Q8_0), greedy prompt lookup, and DFlash block-diffusion speculation with the Unsloth Q8_0 drafter; built on Gufo v0.41.0.",
+          "platforms": [
+            "linux"
+          ],
+          "revision": "a7ccf9ec60cea274a81122e1a966f40b161f7f45",
+          "version": "0.4.0"
+        },
         {
           "api_version": ">= 0.3.20",
           "digest": "sha256:3ee4f1d9eb2bc1aee28c5395d83d58e052866acc366b78dc80c15b4c55cd95d5",
